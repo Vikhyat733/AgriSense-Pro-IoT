@@ -1,0 +1,77 @@
+
+
+===============================================
+         AGRISENSE PRO DASHBOARD
+===============================================
+Temperature      : 24.00 °C
+Humidity         : 40.00 %
+Soil Moisture    : 18 %
+Light Intensity  : 24 %
+Pump Status      : ON
+Relay State      : ACTIVE
+===============================================
+
+===============================================
+         AGRISENSE PRO DASHBOARD
+===============================================
+Temperature      : 24.00 °C
+Humidity         : 40.00 %
+Soil Moisture    : 18 %
+Light Intensity  : 24 %
+Pump Status      : ON
+Relay State      : ACTIVE
+===============================================
+
+===============================================
+         AGRISENSE PRO DASHBOARD
+===============================================
+Temperature      : 24.00 °C
+Humidity         : 40.00 %
+Soil Moisture    : 18 %
+Light Intensity  : 24 %
+Pump Status      : ON
+Relay State      : ACTIVE
+===============================================
+
+===============================================
+         AGRISENSE PRO DASHBOARD
+===============================================
+Temperature      : 24.00 °C
+Humidity         : 40.00 %
+Soil Moisture    : 18 %
+Light Intensity  : 24 %
+Pump Status      : ON
+Relay State      : ACTIVE
+===============================================
+
+===============================================
+         AGRISENSE PRO DASHBOARD
+===============================================
+Temperature      : 24.00 °C
+Humidity         : 40.00 %
+Soil Moisture    : 18 %
+Light Intensity  : 24 %
+Pump Status      : ON
+Relay State      : ACTIVE
+===============================================
+
+===============================================
+         AGRISENSE PRO DASHBOARD
+===============================================
+Temperature      : 24.00 °C
+Humidity         : 40.00 %
+Soil Moisture    : 90 %
+Light Intensity  : 24 %
+Pump Status      : OFF
+Relay State      : INACTIVE
+===============================================
+
+===============================================
+         AGRISENSE PRO DASHBOARD
+===============================================
+Temperature      : 24.00 °C
+Humidity         : 40.00 %
+Soil Moisture    : 95 %
+Light Intensity  : 24 %
+Pump Status      : OFF
+Relay State      : INACTIVE
